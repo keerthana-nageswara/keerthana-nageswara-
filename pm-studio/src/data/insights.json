@@ -1,0 +1,30 @@
+[
+  {
+    "id": "seed-1",
+    "severity": "red",
+    "headline": "Orion: one student doing 58% of the work",
+    "detail": "Liam O'Connor has carried Orion across all four deliverables this sprint. The other three members average 14% each.",
+    "route": "/dashboard/team/Orion"
+  },
+  {
+    "id": "seed-2",
+    "severity": "amber",
+    "headline": "Helios: Marco Diaz averaging 12% contribution",
+    "detail": "Marco's activity has been flat for two weeks. Last touched a deliverable on Day 4.",
+    "route": "/dashboard/team/Helios"
+  },
+  {
+    "id": "seed-3",
+    "severity": "amber",
+    "headline": "Orion: 2 of 4 deliverables submitted late",
+    "detail": "Customer interviews and Prototype review both slipped past the due date.",
+    "route": "/dashboard/team/Orion"
+  },
+  {
+    "id": "seed-4",
+    "severity": "green",
+    "headline": "Quasar: most balanced team this sprint",
+    "detail": "All four members contributed within 2 points of each other on every deliverable.",
+    "route": "/dashboard/team/Quasar"
+  }
+]

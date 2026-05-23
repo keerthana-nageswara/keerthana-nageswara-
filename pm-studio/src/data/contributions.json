@@ -1,0 +1,121 @@
+[
+  { "team": "Helios", "member": "Aanya Sharma", "deliverable": "Market sizing", "contribution_pct": 35, "submitted_by": true, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 6" },
+  { "team": "Helios", "member": "Ben Carter", "deliverable": "Market sizing", "contribution_pct": 30, "submitted_by": false, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 5" },
+  { "team": "Helios", "member": "Marco Diaz", "deliverable": "Market sizing", "contribution_pct": 15, "submitted_by": false, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 2" },
+  { "team": "Helios", "member": "Priya Rao", "deliverable": "Market sizing", "contribution_pct": 20, "submitted_by": false, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 6" },
+
+  { "team": "Helios", "member": "Aanya Sharma", "deliverable": "Customer interviews", "contribution_pct": 30, "submitted_by": false, "due_date": "Feb 25", "status": "On time", "last_touch": "Day 7" },
+  { "team": "Helios", "member": "Ben Carter", "deliverable": "Customer interviews", "contribution_pct": 35, "submitted_by": true, "due_date": "Feb 25", "status": "On time", "last_touch": "Day 7" },
+  { "team": "Helios", "member": "Marco Diaz", "deliverable": "Customer interviews", "contribution_pct": 10, "submitted_by": false, "due_date": "Feb 25", "status": "On time", "last_touch": "Day 3" },
+  { "team": "Helios", "member": "Priya Rao", "deliverable": "Customer interviews", "contribution_pct": 25, "submitted_by": false, "due_date": "Feb 25", "status": "On time", "last_touch": "Day 6" },
+
+  { "team": "Helios", "member": "Aanya Sharma", "deliverable": "Hill statement", "contribution_pct": 40, "submitted_by": true, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 5" },
+  { "team": "Helios", "member": "Ben Carter", "deliverable": "Hill statement", "contribution_pct": 25, "submitted_by": false, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 5" },
+  { "team": "Helios", "member": "Marco Diaz", "deliverable": "Hill statement", "contribution_pct": 10, "submitted_by": false, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 1" },
+  { "team": "Helios", "member": "Priya Rao", "deliverable": "Hill statement", "contribution_pct": 25, "submitted_by": false, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 4" },
+
+  { "team": "Helios", "member": "Aanya Sharma", "deliverable": "Prototype review", "contribution_pct": 35, "submitted_by": false, "due_date": "Mar 11", "status": "On time", "last_touch": "Day 8" },
+  { "team": "Helios", "member": "Ben Carter", "deliverable": "Prototype review", "contribution_pct": 30, "submitted_by": false, "due_date": "Mar 11", "status": "On time", "last_touch": "Day 7" },
+  { "team": "Helios", "member": "Marco Diaz", "deliverable": "Prototype review", "contribution_pct": 12, "submitted_by": false, "due_date": "Mar 11", "status": "On time", "last_touch": "Day 4" },
+  { "team": "Helios", "member": "Priya Rao", "deliverable": "Prototype review", "contribution_pct": 23, "submitted_by": true, "due_date": "Mar 11", "status": "On time", "last_touch": "Day 8" },
+
+  { "team": "Orion", "member": "Liam O'Connor", "deliverable": "Market sizing", "contribution_pct": 55, "submitted_by": true, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 4" },
+  { "team": "Orion", "member": "Sofia Park", "deliverable": "Market sizing", "contribution_pct": 15, "submitted_by": false, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 2" },
+  { "team": "Orion", "member": "Daniel Kim", "deliverable": "Market sizing", "contribution_pct": 15, "submitted_by": false, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 3" },
+  { "team": "Orion", "member": "Emma Wright", "deliverable": "Market sizing", "contribution_pct": 15, "submitted_by": false, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 2" },
+
+  { "team": "Orion", "member": "Liam O'Connor", "deliverable": "Customer interviews", "contribution_pct": 60, "submitted_by": true, "due_date": "Feb 25", "status": "Late", "last_touch": "Day 9" },
+  { "team": "Orion", "member": "Sofia Park", "deliverable": "Customer interviews", "contribution_pct": 12, "submitted_by": false, "due_date": "Feb 25", "status": "Late", "last_touch": "Day 3" },
+  { "team": "Orion", "member": "Daniel Kim", "deliverable": "Customer interviews", "contribution_pct": 13, "submitted_by": false, "due_date": "Feb 25", "status": "Late", "last_touch": "Day 4" },
+  { "team": "Orion", "member": "Emma Wright", "deliverable": "Customer interviews", "contribution_pct": 15, "submitted_by": false, "due_date": "Feb 25", "status": "Late", "last_touch": "Day 4" },
+
+  { "team": "Orion", "member": "Liam O'Connor", "deliverable": "Hill statement", "contribution_pct": 58, "submitted_by": true, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 3" },
+  { "team": "Orion", "member": "Sofia Park", "deliverable": "Hill statement", "contribution_pct": 14, "submitted_by": false, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 2" },
+  { "team": "Orion", "member": "Daniel Kim", "deliverable": "Hill statement", "contribution_pct": 14, "submitted_by": false, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 2" },
+  { "team": "Orion", "member": "Emma Wright", "deliverable": "Hill statement", "contribution_pct": 14, "submitted_by": false, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 3" },
+
+  { "team": "Orion", "member": "Liam O'Connor", "deliverable": "Prototype review", "contribution_pct": 62, "submitted_by": true, "due_date": "Mar 11", "status": "Late", "last_touch": "Day 10" },
+  { "team": "Orion", "member": "Sofia Park", "deliverable": "Prototype review", "contribution_pct": 10, "submitted_by": false, "due_date": "Mar 11", "status": "Late", "last_touch": "Day 4" },
+  { "team": "Orion", "member": "Daniel Kim", "deliverable": "Prototype review", "contribution_pct": 13, "submitted_by": false, "due_date": "Mar 11", "status": "Late", "last_touch": "Day 5" },
+  { "team": "Orion", "member": "Emma Wright", "deliverable": "Prototype review", "contribution_pct": 15, "submitted_by": false, "due_date": "Mar 11", "status": "Late", "last_touch": "Day 4" },
+
+  { "team": "Nimbus", "member": "Jordan Lee", "deliverable": "Market sizing", "contribution_pct": 26, "submitted_by": true, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 6" },
+  { "team": "Nimbus", "member": "Maya Patel", "deliverable": "Market sizing", "contribution_pct": 24, "submitted_by": false, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 6" },
+  { "team": "Nimbus", "member": "Noah Chen", "deliverable": "Market sizing", "contribution_pct": 25, "submitted_by": false, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 5" },
+  { "team": "Nimbus", "member": "Olivia Martin", "deliverable": "Market sizing", "contribution_pct": 25, "submitted_by": false, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 7" },
+
+  { "team": "Nimbus", "member": "Jordan Lee", "deliverable": "Customer interviews", "contribution_pct": 24, "submitted_by": false, "due_date": "Feb 25", "status": "On time", "last_touch": "Day 5" },
+  { "team": "Nimbus", "member": "Maya Patel", "deliverable": "Customer interviews", "contribution_pct": 26, "submitted_by": true, "due_date": "Feb 25", "status": "On time", "last_touch": "Day 6" },
+  { "team": "Nimbus", "member": "Noah Chen", "deliverable": "Customer interviews", "contribution_pct": 26, "submitted_by": false, "due_date": "Feb 25", "status": "On time", "last_touch": "Day 6" },
+  { "team": "Nimbus", "member": "Olivia Martin", "deliverable": "Customer interviews", "contribution_pct": 24, "submitted_by": false, "due_date": "Feb 25", "status": "On time", "last_touch": "Day 5" },
+
+  { "team": "Nimbus", "member": "Jordan Lee", "deliverable": "Hill statement", "contribution_pct": 25, "submitted_by": false, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 7" },
+  { "team": "Nimbus", "member": "Maya Patel", "deliverable": "Hill statement", "contribution_pct": 25, "submitted_by": false, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 7" },
+  { "team": "Nimbus", "member": "Noah Chen", "deliverable": "Hill statement", "contribution_pct": 25, "submitted_by": true, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 7" },
+  { "team": "Nimbus", "member": "Olivia Martin", "deliverable": "Hill statement", "contribution_pct": 25, "submitted_by": false, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 7" },
+
+  { "team": "Nimbus", "member": "Jordan Lee", "deliverable": "Prototype review", "contribution_pct": 23, "submitted_by": false, "due_date": "Mar 11", "status": "On time", "last_touch": "Day 6" },
+  { "team": "Nimbus", "member": "Maya Patel", "deliverable": "Prototype review", "contribution_pct": 27, "submitted_by": false, "due_date": "Mar 11", "status": "On time", "last_touch": "Day 7" },
+  { "team": "Nimbus", "member": "Noah Chen", "deliverable": "Prototype review", "contribution_pct": 25, "submitted_by": false, "due_date": "Mar 11", "status": "On time", "last_touch": "Day 6" },
+  { "team": "Nimbus", "member": "Olivia Martin", "deliverable": "Prototype review", "contribution_pct": 25, "submitted_by": true, "due_date": "Mar 11", "status": "On time", "last_touch": "Day 6" },
+
+  { "team": "Pulse", "member": "Ava Nguyen", "deliverable": "Market sizing", "contribution_pct": 25, "submitted_by": true, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 5" },
+  { "team": "Pulse", "member": "Ethan Brooks", "deliverable": "Market sizing", "contribution_pct": 25, "submitted_by": false, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 5" },
+  { "team": "Pulse", "member": "Zara Khan", "deliverable": "Market sizing", "contribution_pct": 26, "submitted_by": false, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 6" },
+  { "team": "Pulse", "member": "Lucas Romero", "deliverable": "Market sizing", "contribution_pct": 24, "submitted_by": false, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 5" },
+
+  { "team": "Pulse", "member": "Ava Nguyen", "deliverable": "Customer interviews", "contribution_pct": 27, "submitted_by": false, "due_date": "Feb 25", "status": "On time", "last_touch": "Day 6" },
+  { "team": "Pulse", "member": "Ethan Brooks", "deliverable": "Customer interviews", "contribution_pct": 23, "submitted_by": true, "due_date": "Feb 25", "status": "On time", "last_touch": "Day 6" },
+  { "team": "Pulse", "member": "Zara Khan", "deliverable": "Customer interviews", "contribution_pct": 25, "submitted_by": false, "due_date": "Feb 25", "status": "On time", "last_touch": "Day 6" },
+  { "team": "Pulse", "member": "Lucas Romero", "deliverable": "Customer interviews", "contribution_pct": 25, "submitted_by": false, "due_date": "Feb 25", "status": "On time", "last_touch": "Day 6" },
+
+  { "team": "Pulse", "member": "Ava Nguyen", "deliverable": "Hill statement", "contribution_pct": 25, "submitted_by": false, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 6" },
+  { "team": "Pulse", "member": "Ethan Brooks", "deliverable": "Hill statement", "contribution_pct": 26, "submitted_by": false, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 6" },
+  { "team": "Pulse", "member": "Zara Khan", "deliverable": "Hill statement", "contribution_pct": 24, "submitted_by": true, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 6" },
+  { "team": "Pulse", "member": "Lucas Romero", "deliverable": "Hill statement", "contribution_pct": 25, "submitted_by": false, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 6" },
+
+  { "team": "Pulse", "member": "Ava Nguyen", "deliverable": "Prototype review", "contribution_pct": 24, "submitted_by": false, "due_date": "Mar 11", "status": "On time", "last_touch": "Day 7" },
+  { "team": "Pulse", "member": "Ethan Brooks", "deliverable": "Prototype review", "contribution_pct": 25, "submitted_by": false, "due_date": "Mar 11", "status": "On time", "last_touch": "Day 7" },
+  { "team": "Pulse", "member": "Zara Khan", "deliverable": "Prototype review", "contribution_pct": 26, "submitted_by": false, "due_date": "Mar 11", "status": "On time", "last_touch": "Day 7" },
+  { "team": "Pulse", "member": "Lucas Romero", "deliverable": "Prototype review", "contribution_pct": 25, "submitted_by": true, "due_date": "Mar 11", "status": "On time", "last_touch": "Day 7" },
+
+  { "team": "Quasar", "member": "Mia Johnson", "deliverable": "Market sizing", "contribution_pct": 26, "submitted_by": true, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 5" },
+  { "team": "Quasar", "member": "Caleb Singh", "deliverable": "Market sizing", "contribution_pct": 25, "submitted_by": false, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 5" },
+  { "team": "Quasar", "member": "Hannah Liu", "deliverable": "Market sizing", "contribution_pct": 24, "submitted_by": false, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 5" },
+  { "team": "Quasar", "member": "Isaac Bell", "deliverable": "Market sizing", "contribution_pct": 25, "submitted_by": false, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 5" },
+
+  { "team": "Quasar", "member": "Mia Johnson", "deliverable": "Customer interviews", "contribution_pct": 25, "submitted_by": false, "due_date": "Feb 25", "status": "On time", "last_touch": "Day 6" },
+  { "team": "Quasar", "member": "Caleb Singh", "deliverable": "Customer interviews", "contribution_pct": 26, "submitted_by": true, "due_date": "Feb 25", "status": "On time", "last_touch": "Day 6" },
+  { "team": "Quasar", "member": "Hannah Liu", "deliverable": "Customer interviews", "contribution_pct": 25, "submitted_by": false, "due_date": "Feb 25", "status": "On time", "last_touch": "Day 6" },
+  { "team": "Quasar", "member": "Isaac Bell", "deliverable": "Customer interviews", "contribution_pct": 24, "submitted_by": false, "due_date": "Feb 25", "status": "On time", "last_touch": "Day 6" },
+
+  { "team": "Quasar", "member": "Mia Johnson", "deliverable": "Hill statement", "contribution_pct": 24, "submitted_by": false, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 5" },
+  { "team": "Quasar", "member": "Caleb Singh", "deliverable": "Hill statement", "contribution_pct": 25, "submitted_by": false, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 5" },
+  { "team": "Quasar", "member": "Hannah Liu", "deliverable": "Hill statement", "contribution_pct": 26, "submitted_by": true, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 5" },
+  { "team": "Quasar", "member": "Isaac Bell", "deliverable": "Hill statement", "contribution_pct": 25, "submitted_by": false, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 5" },
+
+  { "team": "Quasar", "member": "Mia Johnson", "deliverable": "Prototype review", "contribution_pct": 25, "submitted_by": false, "due_date": "Mar 11", "status": "On time", "last_touch": "Day 6" },
+  { "team": "Quasar", "member": "Caleb Singh", "deliverable": "Prototype review", "contribution_pct": 25, "submitted_by": false, "due_date": "Mar 11", "status": "On time", "last_touch": "Day 6" },
+  { "team": "Quasar", "member": "Hannah Liu", "deliverable": "Prototype review", "contribution_pct": 25, "submitted_by": false, "due_date": "Mar 11", "status": "On time", "last_touch": "Day 6" },
+  { "team": "Quasar", "member": "Isaac Bell", "deliverable": "Prototype review", "contribution_pct": 25, "submitted_by": true, "due_date": "Mar 11", "status": "On time", "last_touch": "Day 6" },
+
+  { "team": "Vega", "member": "Ruby Tanaka", "deliverable": "Market sizing", "contribution_pct": 28, "submitted_by": true, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 4" },
+  { "team": "Vega", "member": "Felix Wong", "deliverable": "Market sizing", "contribution_pct": 24, "submitted_by": false, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 4" },
+  { "team": "Vega", "member": "Grace Adler", "deliverable": "Market sizing", "contribution_pct": 24, "submitted_by": false, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 4" },
+  { "team": "Vega", "member": "Henry Cole", "deliverable": "Market sizing", "contribution_pct": 24, "submitted_by": false, "due_date": "Feb 18", "status": "On time", "last_touch": "Day 4" },
+
+  { "team": "Vega", "member": "Ruby Tanaka", "deliverable": "Customer interviews", "contribution_pct": 25, "submitted_by": false, "due_date": "Feb 25", "status": "On time", "last_touch": "Day 6" },
+  { "team": "Vega", "member": "Felix Wong", "deliverable": "Customer interviews", "contribution_pct": 25, "submitted_by": true, "due_date": "Feb 25", "status": "On time", "last_touch": "Day 6" },
+  { "team": "Vega", "member": "Grace Adler", "deliverable": "Customer interviews", "contribution_pct": 25, "submitted_by": false, "due_date": "Feb 25", "status": "On time", "last_touch": "Day 6" },
+  { "team": "Vega", "member": "Henry Cole", "deliverable": "Customer interviews", "contribution_pct": 25, "submitted_by": false, "due_date": "Feb 25", "status": "On time", "last_touch": "Day 6" },
+
+  { "team": "Vega", "member": "Ruby Tanaka", "deliverable": "Hill statement", "contribution_pct": 24, "submitted_by": false, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 5" },
+  { "team": "Vega", "member": "Felix Wong", "deliverable": "Hill statement", "contribution_pct": 26, "submitted_by": false, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 5" },
+  { "team": "Vega", "member": "Grace Adler", "deliverable": "Hill statement", "contribution_pct": 25, "submitted_by": true, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 5" },
+  { "team": "Vega", "member": "Henry Cole", "deliverable": "Hill statement", "contribution_pct": 25, "submitted_by": false, "due_date": "Mar 4", "status": "On time", "last_touch": "Day 5" },
+
+  { "team": "Vega", "member": "Ruby Tanaka", "deliverable": "Prototype review", "contribution_pct": 26, "submitted_by": false, "due_date": "Mar 11", "status": "On time", "last_touch": "Day 7" },
+  { "team": "Vega", "member": "Felix Wong", "deliverable": "Prototype review", "contribution_pct": 24, "submitted_by": false, "due_date": "Mar 11", "status": "On time", "last_touch": "Day 7" },
+  { "team": "Vega", "member": "Grace Adler", "deliverable": "Prototype review", "contribution_pct": 25, "submitted_by": false, "due_date": "Mar 11", "status": "On time", "last_touch": "Day 7" },
+  { "team": "Vega", "member": "Henry Cole", "deliverable": "Prototype review", "contribution_pct": 25, "submitted_by": true, "due_date": "Mar 11", "status": "On time", "last_touch": "Day 7" }
+]

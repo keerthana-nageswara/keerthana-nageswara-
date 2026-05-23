@@ -1,0 +1,31 @@
+[
+  { "team": "Helios", "member": "Aanya Sharma", "role": "PM Lead" },
+  { "team": "Helios", "member": "Ben Carter", "role": "Research" },
+  { "team": "Helios", "member": "Marco Diaz", "role": "Engineering" },
+  { "team": "Helios", "member": "Priya Rao", "role": "Design" },
+
+  { "team": "Orion", "member": "Liam O'Connor", "role": "PM Lead" },
+  { "team": "Orion", "member": "Sofia Park", "role": "Research" },
+  { "team": "Orion", "member": "Daniel Kim", "role": "Engineering" },
+  { "team": "Orion", "member": "Emma Wright", "role": "Design" },
+
+  { "team": "Nimbus", "member": "Jordan Lee", "role": "PM Lead" },
+  { "team": "Nimbus", "member": "Maya Patel", "role": "Research" },
+  { "team": "Nimbus", "member": "Noah Chen", "role": "Engineering" },
+  { "team": "Nimbus", "member": "Olivia Martin", "role": "Design" },
+
+  { "team": "Pulse", "member": "Ava Nguyen", "role": "PM Lead" },
+  { "team": "Pulse", "member": "Ethan Brooks", "role": "Research" },
+  { "team": "Pulse", "member": "Zara Khan", "role": "Engineering" },
+  { "team": "Pulse", "member": "Lucas Romero", "role": "Design" },
+
+  { "team": "Quasar", "member": "Mia Johnson", "role": "PM Lead" },
+  { "team": "Quasar", "member": "Caleb Singh", "role": "Research" },
+  { "team": "Quasar", "member": "Hannah Liu", "role": "Engineering" },
+  { "team": "Quasar", "member": "Isaac Bell", "role": "Design" },
+
+  { "team": "Vega", "member": "Ruby Tanaka", "role": "PM Lead" },
+  { "team": "Vega", "member": "Felix Wong", "role": "Research" },
+  { "team": "Vega", "member": "Grace Adler", "role": "Engineering" },
+  { "team": "Vega", "member": "Henry Cole", "role": "Design" }
+]
